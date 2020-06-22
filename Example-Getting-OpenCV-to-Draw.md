@@ -66,3 +66,5 @@ Run the function we've written to draw the ellipse
 `    drawEllipse()`
 
 This will loop until the program is stopped.
+
+![](https://github.com/Madrick3/LEDWall/blob/liz/Graphics/ezgif.com-video-to-gif.gif)
