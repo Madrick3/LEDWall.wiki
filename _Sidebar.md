@@ -1,13 +1,11 @@
 ## Home
-
+### Adding Code to this Repo
 ***
 
 ## Hardware
 ### Wall Manufactoring
 ### Jetson Nano
 ### Pixel Pusher
-
-***
 
 
 ***
