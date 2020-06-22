@@ -6,7 +6,7 @@ This section will go over the basic process of writing a program to get the Open
 
 
 ***
-
+###Importing the Necessary Libraries
 
 First we must import the needed libraries from this repository to preform the tasks specific to displaying on the LED Wall and tracking using OpenCV. We will import PanelWall with all the functions for settings and basic functions to set up drawing shapes. We will also import the desired method of tracking from the LEDwallCV library 
 
@@ -15,6 +15,7 @@ First we must import the needed libraries from this repository to preform the ta
 `from LEDwallCV.track_face import ellipse_face as face`
 
 ***
+### Using Imported CV Data and Writing a Function to Draw
 
 Now, we will create a function to draw what we want using the data we want from the person tracking. Here we will draw an ellipse using the data gather from tracking.
 
@@ -42,7 +43,7 @@ We will end the PanelWall
 
 
 ***
-
+###Writing the Main Function
 
 Next we create our main function to run the function we've written.
 
