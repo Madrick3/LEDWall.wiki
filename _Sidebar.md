@@ -1,5 +1,5 @@
 ## Home
-### Welcome
+### [Welcome](https://github.com/Madrick3/LEDWall/wiki)
 ### Adding Code to this Repo
 ***
 
