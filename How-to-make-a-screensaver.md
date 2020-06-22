@@ -16,6 +16,7 @@ Let’s make a screensaver!
 2. Declare a class for the screen saver, this is where screensaver exists. Name it “Bouncy” as well, this makes it easy to remember. Inside of it, create a constructor by making a function with the same name as the class name.
 
 
+
 3. Next, open the “PanelWall” file, steps 3-6 will be in this file
 
 4. Create an object in the “PanelWall” file using that class
