@@ -69,7 +69,7 @@ Note about the (x,y) grid. Unlike a typical cartesian coordinate system with pos
 Note: The wall is made of pixels so our viewer shows the different pixel view 
 
 (Insert video)
-
+[Test1](https://github.com/Madrick3/LEDWall/blob/master/Media/Workshop/PanelWall%202020-06-22%2010-44-58_Trim.mp4)
 
 15. Now that we have the code working, all that is left to add are surfaces for the ball to bounce off of. So let’s add the walls. Location keeps track of the center of the ball, so if we want the ball to bounce off it’s edges, we need to account for the ball’s radius. The walls are at zero and the width of the screen. So we can use an if statement with those parameters with a radius offset to keep the ball inside the screen. If the ball leaves the screen on the left or right side, the velocity of the ball will switch direction.
 
