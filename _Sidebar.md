@@ -1,17 +1,29 @@
 ## Home
+
+***
+
 ## Hardware
 ### Wall Manufactoring
 ### Jetson Nano
 ### Pixel Pusher
+
+***
+
+
+***
 
 ## Python
 ### OpenCV
 ### LEDwallCV Library
 ### PanelWall Library
 
+***
+
 ## Java/Processing
 ### Drawing Shapes
 ### [Creating a Screensaver](https://github.com/Madrick3/LEDWall/wiki/How-to-make-a-screensaver)
+
+***
 
 ## Connecting Java and Python
 ### [Sending Data to Processing](https://github.com/Madrick3/LEDWall/wiki/Connecting-Python-and-Java)
