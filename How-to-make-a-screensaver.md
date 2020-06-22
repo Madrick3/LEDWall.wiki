@@ -1,4 +1,4 @@
-How to Make a Screen Saver
+# How to Make a Screen Saver
 
 Creating a screen saver is easy and fun:
 
@@ -68,8 +68,7 @@ Note about the (x,y) grid. Unlike a typical cartesian coordinate system with pos
 14. Now that our draw function is drawing, let's test out our code. Click the play button on the top left of the screen. A pop-up screen should appear, navigate through the screen savers using ‘a’ and ‘d’. The screensaver should be to the right so click 'd’ until you see it. I should look like this.
 Note: The wall is made of pixels so our viewer shows the different pixel view 
 
-(Insert video)
-[Test1](https://github.com/Madrick3/LEDWall/blob/master/Media/Workshop/PanelWall%202020-06-22%2010-44-58_Trim.mp4)
+[Ball Drop Code Test 1](https://github.com/Madrick3/LEDWall/blob/master/Media/Workshop/PanelWall%202020-06-22%2010-44-58_Trim.mp4?raw=true)
 
 15. Now that we have the code working, all that is left to add are surfaces for the ball to bounce off of. So let’s add the walls. Location keeps track of the center of the ball, so if we want the ball to bounce off it’s edges, we need to account for the ball’s radius. The walls are at zero and the width of the screen. So we can use an if statement with those parameters with a radius offset to keep the ball inside the screen. If the ball leaves the screen on the left or right side, the velocity of the ball will switch direction.
 
@@ -81,8 +80,7 @@ Note: The wall is made of pixels so our viewer shows the different pixel view
 
 17. Finally, let’s test our code. We should get a ball that can bounce around and bounces lower each time.
 
-(insert video)
-
+[Finished Bouncy Ball Code Test 2](https://github.com/Madrick3/LEDWall/blob/master/Media/Workshop/PanelWall%202020-06-22%2011-09-57_Trim.mp4?raw=true)
 
 Congratulations! You made your first screensaver for the LED wall! This is a basic program, there is a lot of room for expansion. You could make the ball change colors or maybe add a second ball or just start over and make something of your own. You know how to integrate it and test it using our interface, so get creative and make!
 
