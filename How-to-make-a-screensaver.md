@@ -4,7 +4,8 @@ Creating a screen saver is easy and fun:
 
 Background knowledge:
   * Java (preferred) or C++ or some experience preferred
-  * Download processing 3
+  * Download Processing 3
+> [Download Link](https://processing.org/download/)
 
 If you know how to make a screensaver already, steps 1-8 will show you how to make it interact with the wall.
 
