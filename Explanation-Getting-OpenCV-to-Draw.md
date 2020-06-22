@@ -1,6 +1,6 @@
 # Using OpenCV with Python to Draw in Processing with Java
 ## The basic process of using OpenCV to manipulate shapes that you want to draw
-## In This Section: [Explanation](https://github.com/Madrick3/LEDWall/wiki/Explanation-Getting-OpenCV-to-Draw) || [Example](https://github.com/Madrick3/LEDWall/wiki/Example-Getting-OpenCV-to-Draw)
+### In This Section: [Explanation](https://github.com/Madrick3/LEDWall/wiki/Explanation-Getting-OpenCV-to-Draw) || [Example](https://github.com/Madrick3/LEDWall/wiki/Example-Getting-OpenCV-to-Draw)
 
 ***
 ### Introduction
