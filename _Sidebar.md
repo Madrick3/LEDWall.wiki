@@ -8,7 +8,7 @@
 ### PanelWall Library
 ### [Getting CV to Draw](https://github.com/Madrick3/LEDWall/wiki/Getting-OpenCV-to-Draw)
 ## Java/Processing
+### [Sending Data to Processing](https://github.com/Madrick3/LEDWall/wiki/Connecting-Python-and-Java)
 ### Drawing Shapes
-### Screensavers
-[Creating a Screensaver](https://github.com/Madrick3/LEDWall/wiki/How-to-make-a-screensaver)
+### [Creating a Screensaver](https://github.com/Madrick3/LEDWall/wiki/How-to-make-a-screensaver)
 
