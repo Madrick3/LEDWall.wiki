@@ -33,7 +33,8 @@ Let’s make a screensaver!
 8. Return back to the “Bouncy” file. Simply put the point of this screensaver is to make a ball bounce as if there was gravity. But we can modify some things that make the program more interactive.
 
 9. Let’s start by defining some useful variables:
-PVector is a class we can use to define each variable with both x, y values and treat the variable as a vector. To learn more visit: https://processing.org/reference/PVector.html
+PVector is a class we can use to define each variable with both x, y values and treat the variable as a vector.
+ > To learn more about PVector visit: https://processing.org/reference/PVector.html
 
 
 10. Now we need to initialize these variables in the class constructor we made earlier. This is done in the constructor because every time the class bouncy is called from a main or PanelWall. The variables are initialized with some value rather than NULL or empty value.
@@ -41,7 +42,8 @@ PVector is a class we can use to define each variable with both x, y values and 
 Note about the (x,y) grid. Unlike a typical cartesian coordinate system with positive x being right and positive y being above the origin. The origin is in the top left corner of the screen. Right is still a positive x, but down below the origin is a positive y.
 
 
-11. Great now that we know how the screen saver is going to start, it’s time to draw it and update changes as time passes. To do this we initialize two functions in the “Bouncy” class. We are going to call them “update” and “draw”. “draw” - is a unique function where we will place our graphics into, to learn more visit: https://processing.org/reference/draw_.html
+11. Great now that we know how the screen saver is going to start, it’s time to draw it and update changes as time passes. To do this we initialize two functions in the “Bouncy” class. We are going to call them “update” and “draw”. “draw” - is a unique function where we will place our graphics into.
+> To learn more about draw visit: https://processing.org/reference/draw_.html
 
 
 
@@ -49,11 +51,11 @@ Note about the (x,y) grid. Unlike a typical cartesian coordinate system with pos
 
 
 13. Now before we continue, with the update function. Let’s test our code. In order to do that we need to modify the draw function. Let’s add a background color and make a shape. To do this we set the outline and fill of the shape and then specify what shape. To make the ball we will use a circle with a diameter as diameter. These parameters can be modified for different sizes and colors. To learn more about any of these functions visit the links below:
-Background: https://processing.org/reference/background_.html
-Stroke: https://processing.org/reference/stroke_.html
-StrokeWeight: https://processing.org/reference/strokeWeight_.html
-Fill: https://processing.org/reference/fill_.html
-Circle: https://processing.org/reference/circle_.html
+> * Background: https://processing.org/reference/background_.html
+> * Stroke: https://processing.org/reference/stroke_.html
+> * StrokeWeight: https://processing.org/reference/strokeWeight_.html
+> * Fill: https://processing.org/reference/fill_.html
+> * Circle: https://processing.org/reference/circle_.html
 
 
 
@@ -67,7 +69,7 @@ Note: The wall is made of pixels so our viewer shows the different pixel view
 
 
 
-16. All that is left is the ground. The bottom of the screen is the height of the screen distance from the origin. Thus, we can say if the ball’s y position is past the height minus the radius it's at the ground and needs to bounce back up. However, we need to account for the loss of energy. We will reduce the overall velocity by 5 percent as shown on line 32. This will make the ball bounce lower after each time it hit the ground making it realistic. It is negative because the velocity changes direction as it bounces up. Feel free to mess with this parameter.
+16. All that is left is the ground. The bottom of the screen is the height of the screen distance from the origin. Thus, we can say if the ball’s y position is past the height minus the radius it's at the ground and needs to bounce back up. However, we need to account for the loss of energy. We will reduce the overall velocity by 5 percent as shown in line 32. This will make the ball bounce lower after each time it hit the ground making it realistic. It is negative because the velocity changes direction as it bounces up. Feel free to mess with this parameter.
 
 
 
@@ -77,3 +79,5 @@ Note: The wall is made of pixels so our viewer shows the different pixel view
 
 
 Congratulations! You made your first screensaver for the LED wall! This is a basic program, there is a lot of room for expansion. You could make the ball change colors or maybe add a second ball or just start over and make something of your own. You know how to integrate it and test it using our interface, so get creative and make!
+
+> Need inspiration? Visit this link to see examples of code: https://processing.org/examples/
