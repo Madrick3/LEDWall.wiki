@@ -17,7 +17,7 @@
 ### LEDwallCV Library
 [What It Is](https://github.com/Madrick3/LEDWall/wiki/What-it-is-CV-Library) || [Code](https://github.com/Madrick3/LEDWall/wiki/Code-CV-Library) || [Creating](https://github.com/Madrick3/LEDWall/wiki/Adding-Code-CV-Library)
 ### PanelWall Library
-
+[What It Is](https://github.com/Madrick3/LEDWall/wiki/What-it-Is-Panel-Wall) || [Code](https://github.com/Madrick3/LEDWall/wiki/Code-PanelWall) || [Configuring](https://github.com/Madrick3/LEDWall/wiki/Configuring-PanelWall)
 ***
 
 ## Java/Processing
