@@ -15,6 +15,7 @@
 ### OpenCV
 [What Is It](https://github.com/Madrick3/LEDWall/wiki/What-it-Is---OpenCV) || [How We Use It](https://github.com/Madrick3/LEDWall/wiki/How-We-Use-it-OpenCV)
 ### LEDwallCV Library
+[What It Is](https://github.com/Madrick3/LEDWall/wiki/What-it-is-CV-Library) || [Code](https://github.com/Madrick3/LEDWall/wiki/Code-CV-Library) || [Creating](https://github.com/Madrick3/LEDWall/wiki/Adding-Code-CV-Library)
 ### PanelWall Library
 
 ***
