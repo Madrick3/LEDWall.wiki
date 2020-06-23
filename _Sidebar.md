@@ -13,6 +13,7 @@
 
 ## Python
 ### OpenCV
+[What Is It](https://github.com/Madrick3/LEDWall/wiki/What-it-Is---OpenCV) || [How We Use It](https://github.com/Madrick3/LEDWall/wiki/How-We-Use-it-OpenCV)
 ### LEDwallCV Library
 ### PanelWall Library
 
