@@ -26,7 +26,8 @@
 ***
 
 ## Connecting Java and Python
-### [Sending Data to Processing](https://github.com/Madrick3/LEDWall/wiki/Connecting-Python-and-Java)
+### Using the Web Socket
+[Web Socket](https://github.com/Madrick3/LEDWall/wiki/What-is-a-Web-Socket)|| [Sending Data to Processing](https://github.com/Madrick3/LEDWall/wiki/Connecting-Python-and-Java)
 ### Getting OpenCV to Draw
 [Explanation](https://github.com/Madrick3/LEDWall/wiki/Explanation-Getting-OpenCV-to-Draw) ||
 [Example](https://github.com/Madrick3/LEDWall/wiki/Example-Getting-OpenCV-to-Draw)
