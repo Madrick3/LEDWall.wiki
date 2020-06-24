@@ -5,7 +5,7 @@
 
 ## Hardware
 ### Design
-[Design](https://github.com/Madrick3/LEDWall/wiki/Hardware-Design) || [Jetson Nano](https://github.com/Madrick3/LEDWall/wiki/Jetson-Nano)|| [Pixel Pusher](https://github.com/Madrick3/LEDWall/wiki/Pixel-Pusher)
+[Design](https://github.com/Madrick3/LEDWall/wiki/Hardware-Design) || [JetsonNano](https://github.com/Madrick3/LEDWall/wiki/Jetson-Nano)|| [PixelPusher](https://github.com/Madrick3/LEDWall/wiki/Pixel-Pusher)
 
 
 ***
