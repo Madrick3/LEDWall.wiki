@@ -6,6 +6,8 @@
 ## Hardware
 ### Design
 [Design](https://github.com/Madrick3/LEDWall/wiki/Hardware-Design) || [JetsonNano](https://github.com/Madrick3/LEDWall/wiki/Jetson-Nano)|| [PixelPusher](https://github.com/Madrick3/LEDWall/wiki/Pixel-Pusher)
+### Electrical Components
+[Diagram](https://github.com/Madrick3/LEDWall/wiki/Electrical-Diagram) || [Power Supply](https://github.com/Madrick3/LEDWall/wiki/Power-Supply)
 
 
 ***
